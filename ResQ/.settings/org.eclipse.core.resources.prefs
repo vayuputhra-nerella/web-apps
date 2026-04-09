@@ -1,0 +1,15 @@
+eclipse.preferences.version=1
+encoding//src/main/webapp/admin_dashboard.jsp=UTF-8
+encoding//src/main/webapp/admin_reports.jsp=UTF-8
+encoding//src/main/webapp/hospital_dashboard.jsp=UTF-8
+encoding//src/main/webapp/index.jsp=UTF-8
+encoding//src/main/webapp/login.jsp=UTF-8
+encoding//src/main/webapp/public_dashboard.jsp=UTF-8
+encoding//src/main/webapp/register.jsp=UTF-8
+encoding//src/main/webapp/report_accident.jsp=UTF-8
+encoding//src/main/webapp/view_AllUsers.jsp=UTF-8
+encoding//src/main/webapp/view_accidents.jsp=UTF-8
+encoding//src/main/webapp/view_myreports.jsp=UTF-8
+encoding//src/main/webapp/volunteer_alerts.jsp=UTF-8
+encoding//src/main/webapp/volunteer_dashboard.jsp=UTF-8
+encoding/<project>=UTF-8
